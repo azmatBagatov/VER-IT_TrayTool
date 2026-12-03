@@ -2,7 +2,7 @@ VER-IT Tray-Tool 1.0.0 – Created by Maximilian Verbaast
 
 - Zweck: Helfer im Infobereich der Taskleiste für den IT-Support – IP-Info, Passwörter, Ping, Portcheck, Textbausteine für Tickets und Kunden-Schnellzugriffe, alles per Hotkey, Tray-Menü oder Schnellstart-Suche
 - Voraussetzung: Windows 10/11 mit Windows PowerShell 5.1 (ist in Windows enthalten), keine Adminrechte, keine Zusatzmodule
-- Installation: ZIP entpacken → Rechtsklick auf „Install-VERIT-TrayTool.ps1“ → „Mit PowerShell ausführen“
+- Installation: ZIP entpacken, Rechtsklick auf „Start-als-admin.cmd", als admin ausführen
 - Was die Installation macht: Programmordner %LOCALAPPDATA%\Programs\VER-IT\TrayTool, VER-IT-Symbol, Starter-EXE ohne Konsolenfenster, Startmenü-Eintrag „VER-IT Tray-Tool“, Autostart bei der Anmeldung, Tool wird direkt gestartet
 - Installer-Optionen: -KeinAutostart, -KeinStart, -Ziel <Ordner>
 - Ohne Installation testen: Rechtsklick auf „VER-IT-TrayTool.ps1“ → „Mit PowerShell ausführen“ (startet sich unsichtbar neu und landet im Infobereich)
